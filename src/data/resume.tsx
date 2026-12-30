@@ -170,5 +170,16 @@ I believe good software should do more than look impressive. It should solve rea
     },
   ],
 
-  hackathons: [],
+  hackathons: [] as {
+  title: string;
+  dates: string;
+  location: string;
+  description: string;
+  image: string;
+  links: {
+    title: string;
+    href: string;
+    icon: React.ReactNode;
+  }[];
+}[],
 };
