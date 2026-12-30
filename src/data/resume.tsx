@@ -128,7 +128,7 @@ I believe good software should do more than look impressive. It should solve rea
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "",
+      image: "/images/devworth.png",
       video: "",
     },
 
@@ -151,7 +151,7 @@ I believe good software should do more than look impressive. It should solve rea
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "",
+      image: "/images/data-for-startups.png",
       video: "",
     },
 
@@ -175,7 +175,7 @@ I believe good software should do more than look impressive. It should solve rea
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "",
+      image: "/images/exopic.png",
       video: "",
     },
   ],
