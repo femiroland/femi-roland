@@ -137,6 +137,15 @@ export function ProjectCard({
             ))}
           </div>
         )}
+        <div className="pt-3 border-t border-border">
+  <Link
+    href={`/projects/${title === "DevWorth" ? "devworth" : title === "EXOPIC" ? "exopic" : title === "Data for Startups" ? "data-for-startups" : ""}`}
+    className="flex items-center justify-between text-xs font-medium hover:text-primary transition-colors"
+  >
+    Read case study
+    <ArrowUpRight className="size-4" />
+  </Link>
+</div>
       </div>
     </div>
   )}
