@@ -87,7 +87,17 @@ I believe good software should do more than look impressive. It should solve rea
     },
   },
 
-  work: [],
+  work: [] as {
+  company: string;
+  href: string;
+  badges: string[];
+  location: string;
+  title: string;
+  logoUrl: string;
+  start: string;
+  end: string;
+  description: string;
+}[],
 
   education: [],
 
