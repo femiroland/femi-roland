@@ -1,47 +1,156 @@
 <div align="center">
-<img alt="Portfolio" src="https://github.com/dillionverma/portfolio/assets/16860528/57ffca81-3f0a-4425-b31d-094f61725455" width="90%">
+
+FEMI ROLAND
+
+Software Developer · Product Builder · Technology Enthusiast
+
+Building digital products, engineering useful experiences, and turning ideas into working software.
+
+<br/>
+<a href="https://femiroland.vercel.app">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://github.com/femiroland">
+  <img src="https://img.shields.io/badge/GITHUB-Follow%20My%20Work-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/femiroland">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:2563EB&height=3&section=header" width="100%" />
 </div>
 
-# Portfolio [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdillionverma%2Fportfolio)
+Overview
 
-Built with next.js, [shadcn/ui](https://ui.shadcn.com/), and [magic ui](https://magicui.design/), deployed on Vercel.
+This repository contains the source code for my personal developer portfolio.
 
-# Features
+It is designed to showcase my work, technical capabilities, projects, and approach to software development through a modern and responsive web experience.
 
-- Setup only takes a few minutes by editing the [single config file](./src/data/resume.tsx)
-- Built using Next.js 14, React, Typescript, Shadcn/UI, TailwindCSS, Framer Motion, Magic UI
-- Includes a blog
-- Responsive for different devices
-- Optimized for Next.js and Vercel
+The portfolio is more than a collection of links. It is a central place to explore what I build, how I approach problems, and the products I am working on.
 
-# Getting Started Locally
+About Me
 
-1. Clone this repository to your local machine:
+I’m Femi Roland, a software developer interested in building practical, scalable, and well-designed digital products.
 
-   ```bash
-   git clone https://github.com/dillionverma/portfolio
-   ```
+My work spans frontend and backend development, product engineering, and independent technology projects.
 
-2. Move to the cloned directory
+I enjoy taking ideas from concept to implementation, understanding the problems behind products, and creating experiences that are simple to use and meaningful.
 
-   ```bash
-   cd portfolio
-   ```
+What I Work With
 
-3. Install dependencies:
+Area	Technologies
+Frontend	React, Next.js, JavaScript, TypeScript
+Styling	Tailwind CSS, CSS
+Backend	Node.js, REST APIs
+Development	Git, GitHub
+Product Engineering	Interface development, application architecture, product implementation
 
-   ```bash
-   pnpm install
-   ```
+Featured Projects
 
-4. Start the local Server:
+DevWorth
 
-   ```bash
-   pnpm dev
-   ```
+A developer valuation and recognition platform.
 
-5. Open the [Config file](./src/data/resume.tsx) and make changes
+Website: https://devworth.vercel.app
 
-# License
+EXOPIC
 
-Licensed under the [MIT license](https://github.com/dillionverma/portfolio/blob/main/LICENSE.md).
+An emerging technology venture focused on software engineering and digital products.
+
+Website: https://exopic.vercel.app
+
+Data for Startups
+
+A data-focused project built to support startup-related research and discovery.
+
+Website: https://dataforstartups.io
+
+Built With
+
+This portfolio is built using:
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+* Magic UI
+* Lucide Icons
+* Motion
+
+Project Structure
+
+femi-roland/
+│
+├── public/
+│   ├── me.png
+│   └── assets/
+│
+├── src/
+│   ├── app/
+│   │   ├── page.tsx
+│   │   └── projects/
+│   │
+│   ├── components/
+│   │   ├── section/
+│   │   └── project-card.tsx
+│   │
+│   └── data/
+│       └── resume.tsx
+│
+├── package.json
+└── README.md
+
+Getting Started
+
+Clone the repository:
+
+git clone https://github.com/femiroland/femi-roland.git
+
+Navigate into the project:
+
+cd femi-roland
+
+Install dependencies:
+
+pnpm install
+
+Start the development server:
+
+pnpm dev
+
+Open:
+
+http://localhost:3000
+
+Development Philosophy
+
+I believe good software should combine:
+
+* Clear problem-solving.
+* Thoughtful user experiences.
+* Maintainable implementation.
+* Functional simplicity.
+* Continuous improvement.
+
+The goal is not simply to make software look good, but to make it useful, reliable, and worth using.
+
+Connect
+
+Interested in collaborating, building something, or discussing an opportunity?
+
+Reach out through any of these channels:
+
+* Portfolio: https://femiroland.vercel.app
+* GitHub: https://github.com/femiroland
+* LinkedIn: https://linkedin.com/in/femiroland
+* X: https://x.com/thefemiroland
+
+⸻
+
+<div align="center">
+
+Femi Roland
+
+Software Developer · Building with purpose.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:2563EB&height=3&section=footer" width="100%" />
+</div>
