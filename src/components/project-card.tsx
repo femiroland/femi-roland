@@ -48,12 +48,20 @@ export function ProjectCard({
   description,
   dates,
   tags,
-  link,
   image,
   video,
   links,
   className,
 }: Props) {
+  const caseStudySlug =
+    title === "DevWorth"
+      ? "devworth"
+      : title === "EXOPIC"
+        ? "exopic"
+        : title === "Data for Startups"
+          ? "data-for-startups"
+          : null;
+
   return (
     <div
       className={cn(
@@ -83,11 +91,12 @@ export function ProjectCard({
             <div className="w-full h-48 bg-muted" />
           )}
         </Link>
+
         {links && links.length > 0 && (
           <div className="absolute top-2 right-2 flex flex-wrap gap-2">
-            {links.map((link, idx) => (
+            {links.map((item, idx) => (
               <Link
-                href={link.href}
+                href={item.href}
                 key={idx}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -97,20 +106,22 @@ export function ProjectCard({
                   className="flex items-center gap-1.5 text-xs bg-black text-white hover:bg-black/90"
                   variant="default"
                 >
-                  {link.icon}
-                  {link.type}
+                  {item.icon}
+                  {item.type}
                 </Badge>
               </Link>
             ))}
           </div>
         )}
       </div>
+
       <div className="p-6 flex flex-col gap-3 flex-1">
         <div className="flex items-start justify-between gap-2">
           <div className="flex flex-col gap-1">
             <h3 className="font-semibold">{title}</h3>
             <time className="text-xs text-muted-foreground">{dates}</time>
           </div>
+
           <Link
             href={href || "#"}
             target="_blank"
@@ -121,9 +132,11 @@ export function ProjectCard({
             <ArrowUpRight className="h-4 w-4" aria-hidden />
           </Link>
         </div>
+
         <div className="text-xs flex-1 prose max-w-full text-pretty font-sans leading-relaxed text-muted-foreground dark:prose-invert">
           <Markdown>{description}</Markdown>
         </div>
+
         {tags && tags.length > 0 && (
           <div className="flex flex-wrap gap-1 mt-auto">
             {tags.map((tag) => (
@@ -137,24 +150,19 @@ export function ProjectCard({
             ))}
           </div>
         )}
-        <div className="pt-3 border-t border-border">
-  <Link
-    href={`/projects/${title === "DevWorth" ? "devworth" : title === "EXOPIC" ? "exopic" : title === "Data for Startups" ? "data-for-startups" : ""}`}
-    className="flex items-center justify-between text-xs font-medium hover:text-primary transition-colors"
-  >
-    Read case study
-    <ArrowUpRight className="size-4" />
-  </Link>
-</div>
+
+        {caseStudySlug && (
+          <div className="pt-3 border-t border-border">
+            <Link
+              href={`/projects/${caseStudySlug}`}
+              className="flex items-center justify-between text-xs font-medium hover:text-primary transition-colors"
+            >
+              Read case study
+              <ArrowUpRight className="size-4" />
+            </Link>
+          </div>
+        )}
       </div>
     </div>
-  )}
-        <div className="pt-3 border-t border-border">
-          <Link
-            href={`/projects/${props.title === "DevWorth" ? "devworth" : props.title === "EXOPIC" ? "exopic" : props.title === "Data for Startups" ? "data-for-startups" : ""}`}
-            className="flex items-center justify-between text-xs font-medium hover:text-primary transition-colors"
-          >
-            Read case study
-            <ArrowUpRight className="size-4" />
-          </Link>
-        </div>
+  );
+}
