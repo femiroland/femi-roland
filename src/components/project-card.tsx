@@ -1,30 +1,40 @@
-/* eslint-disable @next/next/no-img-element */
 "use client";
-
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import Markdown from "react-markdown";
-
-function ProjectImage({ src, alt }: { src: string; alt: string }) {
+function ProjectImage({
+  src,
+  alt,
+  priority = false,
+}: {
+  src: string;
+  alt: string;
+  priority?: boolean;
+}) {
   const [imageError, setImageError] = useState(false);
-
   if (!src || imageError) {
-    return <div className="w-full h-48 bg-muted" />;
+    return <div className="h-48 w-full bg-muted" />;
   }
-
   return (
-    <img
-      src={src}
-      alt={alt}
-      className="w-full h-48 object-cover"
-      onError={() => setImageError(true)}
-    />
+    <div className="relative h-48 w-full overflow-hidden bg-muted">
+      <Image
+        src={src}
+        alt={alt}
+        fill
+        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        priority={priority}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : "auto"}
+        className="object-cover"
+        onError={() => setImageError(true)}
+      />
+    </div>
   );
 }
-
 interface Props {
   title: string;
   href?: string;
@@ -41,7 +51,6 @@ interface Props {
   }[];
   className?: string;
 }
-
 export function ProjectCard({
   title,
   href,
@@ -61,7 +70,6 @@ export function ProjectCard({
         : title === "Data for Startups"
           ? "data-for-startups"
           : null;
-
   return (
     <div
       className={cn(
@@ -83,15 +91,19 @@ export function ProjectCard({
               loop
               muted
               playsInline
+              preload="metadata"
               className="w-full h-48 object-cover"
             />
           ) : image ? (
-            <ProjectImage src={image} alt={title} />
+            <ProjectImage
+              src={image}
+              alt={title}
+              priority={title === "DevWorth" || title === "EXOPIC"}
+            />
           ) : (
             <div className="w-full h-48 bg-muted" />
           )}
         </Link>
-
         {links && links.length > 0 && (
           <div className="absolute top-2 right-2 flex flex-wrap gap-2">
             {links.map((item, idx) => (
@@ -114,14 +126,12 @@ export function ProjectCard({
           </div>
         )}
       </div>
-
       <div className="p-6 flex flex-col gap-3 flex-1">
         <div className="flex items-start justify-between gap-2">
           <div className="flex flex-col gap-1">
             <h3 className="font-semibold">{title}</h3>
             <time className="text-xs text-muted-foreground">{dates}</time>
           </div>
-
           <Link
             href={href || "#"}
             target="_blank"
@@ -132,11 +142,9 @@ export function ProjectCard({
             <ArrowUpRight className="h-4 w-4" aria-hidden />
           </Link>
         </div>
-
         <div className="text-xs flex-1 prose max-w-full text-pretty font-sans leading-relaxed text-muted-foreground dark:prose-invert">
           <Markdown>{description}</Markdown>
         </div>
-
         {tags && tags.length > 0 && (
           <div className="flex flex-wrap gap-1 mt-auto">
             {tags.map((tag) => (
@@ -150,7 +158,6 @@ export function ProjectCard({
             ))}
           </div>
         )}
-
         {caseStudySlug && (
           <div className="pt-3 border-t border-border">
             <Link
