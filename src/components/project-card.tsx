@@ -95,11 +95,11 @@ export function ProjectCard({
               className="w-full h-48 object-cover"
             />
           ) : image ? (
-            <ProjectImage
-              src={image}
-              alt={title}
-              priority={title === "DevWorth" || title === "EXOPIC"}
-            />
+           <ProjectImage
+             src={image}
+             alt={title}
+             priority={title === "DevWorth" || title === "Data for Startups"}
+           />
           ) : (
             <div className="w-full h-48 bg-muted" />
           )}
